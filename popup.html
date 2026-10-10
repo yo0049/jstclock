@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,6 +17,7 @@
             background: #1a1a2e;
             color: #fff;
         }
+
         button {
             padding: 15px 30px;
             font-size: 18px;
@@ -26,9 +28,11 @@
             cursor: pointer;
             transition: background 0.3s;
         }
+
         button:hover {
             background: #ff6b81;
         }
+
         p {
             margin-top: 10px;
             color: #aaa;
@@ -36,16 +40,18 @@
         }
     </style>
 </head>
+
 <body>
     <button onclick="openClock()">NTP Clock をポップアップで開く</button>
     <p>※ ポップアップブロッカーが有効な場合は許可してください</p>
 
     <script>
         function openClock() {
-            const url = "https://yo0049.github.io/jstclock/local.html";
-            const features = "popup=yes,width=450,height=650,resizable=yes,scrollbars=no";
+            const url = "index.html";
+            const features = "popup=yes,width=450,height=120,resizable=yes,scrollbars=no";
             window.open(url, "NTPClockPopup", features);
         }
     </script>
 </body>
+
 </html>
