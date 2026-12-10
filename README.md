@@ -2,4 +2,4 @@
 小さいウインドウに大きめのミリ秒時計を表示します。
 
 
-https://cb89c4e6.jstclock.pages.dev/popup
+https://jstclock.b9e4.workers.dev/popup
